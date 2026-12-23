@@ -2,7 +2,7 @@
 
 Laboratórios de André Chagas Assis Costa desenvolvidos durante a formação **FAP DevOps — Turma 5**.
 
-Este repositório reúne exercícios menores de Git, containers, máquinas virtuais e infraestrutura como código. Cada laboratório possui suas instruções e uma referência ao repositório de origem.
+Meu caderno de práticas de DevOps: exercícios realizados ao longo da formação, organizados por tema. Cada laboratório tem instruções próprias; quando a atividade foi baseada em material do professor ou desenvolvida em equipe, os créditos estão no README correspondente.
 
 ## Laboratórios
 
@@ -14,6 +14,9 @@ Este repositório reúne exercícios menores de Git, containers, máquinas virtu
 | Vagrant | [Apache em Ubuntu](vagrant/apache/) | VM com VirtualBox, provisionamento Shell e porta encaminhada |
 | Terraform | [AWS S3](terraform/aws-s3/) | Provider, resource, variáveis, data sources e outputs |
 | Terraform | [Google Cloud Storage](terraform/gcp-storage/) | Bucket, validação de variáveis e consulta de recursos |
+| Kubernetes | [Arquitetura, Pod e Service](arquitetura_kubernetes/) | Diagrama, Minikube, Pod, Service e imagem própria (atividade em dupla) |
+| CI e segurança | [GitHub Secrets](github-secrets-demo/) | Injeção de variáveis pelo workflow sem exibir o valor secreto |
+| Containers e segurança | [Hardening de containers](hardening-container/) | Execução sem root, limites, healthchecks e banco sem portas públicas |
 
 ## Começar
 
@@ -26,6 +29,11 @@ Escolha um laboratório e siga o README da pasta. Os ambientes são independente
 
 ## Projetos independentes
 
+- [Improve_ME](https://github.com/ded3v/Improve_ME): simulação corporativa gamificada, com desafios e verificações técnicas.
+- [Docker + Vagrant + Ansible + Testinfra](https://github.com/ded3v/docker-vagrant-testinfra): provisionamento e verificação de infraestrutura.
+- [Grafana Lab](https://github.com/ded3v/grafana_lab): logs de uma aplicação com Alloy, Loki e Grafana.
+- [Cloud-init Lab](https://github.com/ded3v/cloud-init_lab): preparação automatizada de uma VM Ubuntu.
+- [Arquitetura cloud segura](https://github.com/ded3v/arquitetura-cloud-segura): estudo de desenho e justificativa de arquitetura AWS.
 - [Vagrant + Jenkins](https://github.com/ded3v/vagrant-jenkins-cicd): duas VMs, testes e transferência por SCP.
 - [CI Node.js](https://github.com/ded3v/jenkins-nodejs-ci): Jenkins e GitHub Actions.
 - [Password Analyzer](https://github.com/ded3v/password-analyzer): Python e testes unitários.
